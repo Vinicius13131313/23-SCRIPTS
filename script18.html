@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <title>SCRIPT 18</title>
+    <link rel="stylesheet" href="style.css">
+    <script>
+        function sacar() {
+            var v = parseInt(document.getElementById("v").value);
+            var n100 = parseInt(v / 100);
+            v = v - (n100 * 100);
+            var n50 = parseInt(v / 50);
+            v = v - (n50 * 50);
+            alert("Notas de 100: " + n100 + ", Notas de 50: " + n50);
+        }
+    </script>
+</head>
+
+<body>
+    <h1>Caixa Eletrónico</h1>
+    <input id="v" type="number">
+    <button onclick="sacar()">Sacar</button>
+</body>
+
+</html>

@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>SCRIPT 9</title>
+    <link rel="stylesheet" href="style.css">
+    <script>
+        function calcular() {
+            var vh = parseFloat(document.getElementById("vh").value);
+            var qh = parseFloat(document.getElementById("qh").value);
+            var bruto = vh * qh;
+            var ir = 0;
+            if (bruto > 4664) { ir = bruto * 0.275; }
+            else if (bruto > 3751) { ir = bruto * 0.15; }
+            else if (bruto > 2826) { ir = bruto * 0.075; }
+            var total = bruto - ir - (bruto * 0.03);
+            alert("Salario Liquido: " + total);
+        }
+    </script>
+</head>
+<body>
+    <h1>Folha de Pagamento</h1>
+    <input id="vh" type="number" placeholder="Valor hora">
+    <input id="qh" type="number" placeholder="Quantidade horas">
+    <button onclick="calcular()">Calcular</button>
+</body>
+</html>

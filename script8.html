@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>SCRIPT 8</title>
+    <link rel="stylesheet" href="style.css">
+    <script>
+        function verificar() {
+            var t = document.getElementById("t").value;
+            if (t == "M") { alert("Bom Dia!"); }
+            else if (t == "V") { alert("Boa Tarde!"); }
+            else if (t == "N") { alert("Boa Noite!"); }
+            else { alert("Valor Inválido!"); }
+        }
+    </script>
+</head>
+<body>
+    <h1>Turno de Estudo</h1>
+    <input id="t" type="text" placeholder="M, V ou N">
+    <button onclick="verificar()">Verificar</button>
+</body>
+</html>

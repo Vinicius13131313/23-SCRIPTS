@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>SCRIPT 12</title>
+    <link rel="stylesheet" href="style.css">
+    <script>
+        function verificar() {
+            var a = parseFloat(document.getElementById("a").value);
+            var b = parseFloat(document.getElementById("b").value);
+            var c = parseFloat(document.getElementById("c").value);
+            if (a + b > c && a + c > b && b + c > a) {
+                if (a == b && b == c) { alert("Equilátero"); }
+                else if (a == b || a == c || b == c) { alert("Isósceles"); }
+                else { alert("Escaleno"); }
+            } else {
+                alert("Não é um triângulo");
+            }
+        }
+    </script>
+</head>
+<body>
+    <h1>Tipo de Triângulo</h1>
+    <input id="a" type="number">
+    <input id="b" type="number">
+    <input id="c" type="number">
+    <button onclick="verificar()">Verificar</button>
+</body>
+</html>

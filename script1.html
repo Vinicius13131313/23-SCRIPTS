@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <title>SCRIPT 1</title>
+    <link rel="stylesheet" href="style.css">
+    <script>
+        function executar() {
+            var letra = document.getElementById("input").value.toLowerCase();
+            if (letra == "a" || letra == "e" || letra == "i" || letra == "o" || letra == "u") {
+                alert("Vogal");
+            } else {
+                alert("Consoante");
+            }
+        }
+    </script>
+</head>
+
+<body>
+    <h1>Vogal ou Consoante</h1>
+    <input id="input" type="text">
+    <button onclick="executar()">Verificar</button>
+</body>
+
+</html>

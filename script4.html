@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>SCRIPT 4</title>
+    <link rel="stylesheet" href="style.css">
+    <script>
+        function calcular() {
+            var sal = parseFloat(document.getElementById("sal").value);
+            var perc = 0;
+            if (sal <= 1480) { perc = 20; }
+            else if (sal <= 1900) { perc = 15; }
+            else if (sal <= 2500) { perc = 10; }
+            else { perc = 5; }
+            var aumento = sal * (perc / 100);
+            alert("Salario antes: " + sal + " Aumento: " + perc + "% Valor: " + aumento + " Novo Salario: " + (sal + aumento));
+        }
+    </script>
+</head>
+<body>
+    <h1>Reajuste de Salário</h1>
+    <input id="sal" type="number">
+    <button onclick="calcular()">Calcular</button>
+</body>
+</html>

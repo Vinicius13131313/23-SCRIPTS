@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <title>SCRIPT 22</title>
+    <link rel="stylesheet" href="style.css">
+    <script>
+        function calcular() {
+            var l = parseFloat(document.getElementById("l").value);
+            var preco = 6.79;
+            var total = l * preco;
+            if (l > 20) { total = total * 0.94; }
+            alert("Total a pagar: " + total);
+        }
+    </script>
+</head>
+
+<body>
+    <h1>Combustível</h1>
+    <input id="l" type="number">
+    <button onclick="calcular()">Calcular</button>
+</body>
+
+</html>

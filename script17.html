@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <title>SCRIPT 17</title>
+    <link rel="stylesheet" href="style.css">
+    <script>
+        function separar() {
+            var n = parseInt(document.getElementById("n").value);
+            var c = parseInt(n / 100);
+            var resto = n - (c * 100);
+            var d = parseInt(resto / 10);
+            var u = resto - (d * 10);
+            alert(c + " centenas, " + d + " dezenas, " + u + " unidades");
+        }
+    </script>
+</head>
+
+<body>
+    <h1>Centenas, Dezenas e Unidades</h1>
+    <input id="n" type="number">
+    <button onclick="separar()">Separar</button>
+</body>
+
+</html>

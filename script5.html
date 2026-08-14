@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>SCRIPT 5</title>
+    <link rel="stylesheet" href="style.css">
+    <script>
+        function trocar() {
+            var a = document.getElementById("a").value;
+            var b = document.getElementById("b").value;
+            var temp = a;
+            a = b;
+            b = temp;
+            alert("A agora é: " + a + " e B agora é: " + b);
+        }
+    </script>
+</head>
+<body>
+    <h1>Troca de Variáveis</h1>
+    <input id="a" type="text">
+    <input id="b" type="text">
+    <button onclick="trocar()">Trocar</button>
+</body>
+</html>

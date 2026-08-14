@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <title>SCRIPT 16</title>
+    <link rel="stylesheet" href="style.css">
+    <script>
+        function verificar() {
+            var n = document.getElementById("n").value;
+            var div = n / 2;
+            if (div == parseInt(div)) {
+                alert("Par");
+            } else {
+                alert("Ímpar");
+            }
+        }
+    </script>
+</head>
+
+<body>
+    <h1>Par ou Ímpar</h1>
+    <input id="n" type="number">
+    <button onclick="verificar()">Verificar</button>
+</body>
+
+</html>

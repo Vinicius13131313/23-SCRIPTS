@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <title>SCRIPT 21</title>
+    <link rel="stylesheet" href="style.css">
+    <script>
+        function investigar() {
+            var s = 0;
+            if (document.getElementById("p1").value == "s") { s = s + 1; }
+            if (document.getElementById("p2").value == "s") { s = s + 1; }
+            if (s == 2) { alert("Suspeito"); }
+            else if (s > 2) { alert("Cúmplice"); }
+        }
+    </script>
+</head>
+
+<body>
+    <h1>Investigação</h1>
+    <input id="p1" placeholder="Telefonou? (s/n)">
+    <input id="p2" placeholder="Esteve no local? (s/n)">
+    <button onclick="investigar()">Analisar</button>
+</body>
+
+</html>

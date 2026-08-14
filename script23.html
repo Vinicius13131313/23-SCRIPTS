@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <title>SCRIPT 23</title>
+    <link rel="stylesheet" href="style.css">
+    <script>
+        function calcular() {
+            var kg = parseFloat(document.getElementById("kg").value);
+            var total = kg * 24;
+            if (kg > 5) { total = kg * 20; }
+            if (total > 180) { total = total * 0.90; }
+            alert("Preço final: " + total);
+        }
+    </script>
+</head>
+
+<body>
+    <h1>Frutaria</h1>
+    <input id="kg" type="number">
+    <button onclick="calcular()">Calcular</button>
+</body>
+
+</html>

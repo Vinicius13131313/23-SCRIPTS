@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>SCRIPT 10</title>
+    <link rel="stylesheet" href="style.css">
+    <script>
+        function verificar() {
+            var d = parseInt(document.getElementById("d").value);
+            if (d == 1) { alert("Domingo"); }
+            else if (d == 2) { alert("Segunda"); }
+            else if (d == 3) { alert("Terça"); }
+            else if (d == 4) { alert("Quarta"); }
+            else if (d == 5) { alert("Quinta"); }
+            else if (d == 6) { alert("Sexta"); }
+            else if (d == 7) { alert("Sábado"); }
+            else { alert("Valor Inválido"); }
+        }
+    </script>
+</head>
+<body>
+    <h1>Dia da Semana</h1>
+    <input id="d" type="number">
+    <button onclick="verificar()">Verificar</button>
+</body>
+</html>

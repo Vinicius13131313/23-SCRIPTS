@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <title>SCRIPT 20</title>
+    <link rel="stylesheet" href="style.css">
+    <script>
+        function calcular() {
+            var n1 = parseFloat(document.getElementById("n1").value);
+            var n2 = parseFloat(document.getElementById("n2").value);
+            var op = document.getElementById("op").value;
+            var res = 0;
+            if (op == "+") { res = n1 + n2; }
+            else if (op == "-") { res = n1 - n2; }
+            alert("Resultado: " + res);
+        }
+    </script>
+</head>
+
+<body>
+    <h1>Operações Básicas</h1>
+    <input id="n1" type="number">
+    <input id="n2" type="number">
+    <input id="op" type="text" placeholder="+ ou -">
+    <button onclick="calcular()">Calcular</button>
+</body>
+
+</html>

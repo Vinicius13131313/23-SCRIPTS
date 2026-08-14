@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <title>SCRIPT 14</title>
+    <link rel="stylesheet" href="style.css">
+    <script>
+        function verificar() {
+            var ano = parseInt(document.getElementById("ano").value);
+            var div4 = ano / 4;
+            if (div4 == parseInt(div4)) {
+                alert("Pode ser bissexto");
+            } else {
+                alert("Não é bissexto");
+            }
+        }
+    </script>
+</head>
+
+<body>
+    <h1>Ano Bissexto</h1>
+    <input id="ano" type="number">
+    <button onclick="verificar()">Verificar</button>
+</body>
+
+</html>

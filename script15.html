@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <title>SCRIPT 15</title>
+    <link rel="stylesheet" href="style.css">
+    <script>
+        function validar() {
+            var dia = parseInt(document.getElementById("dia").value);
+            var mes = parseInt(document.getElementById("mes").value);
+            if (mes > 0 && mes < 13 && dia > 0 && dia < 32) {
+                alert("Data possivelmente válida");
+            } else {
+                alert("Data inválida");
+            }
+        }
+    </script>
+</head>
+
+<body>
+    <h1>Data Válida</h1>
+    <input id="dia" type="number">
+    <input id="mes" type="number">
+    <button onclick="validar()">Validar</button>
+</body>
+
+</html>

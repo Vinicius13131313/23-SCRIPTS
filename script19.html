@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <title>SCRIPT 19</title>
+    <link rel="stylesheet" href="style.css">
+    <script>
+        function verificar() {
+            var n = parseFloat(document.getElementById("n").value);
+            if (n == parseInt(n)) {
+                alert("Inteiro");
+            } else {
+                alert("Decimal");
+            }
+        }
+    </script>
+</head>
+
+<body>
+    <h1>Inteiro ou Decimal</h1>
+    <input id="n" type="number">
+    <button onclick="verificar()">Verificar</button>
+</body>
+
+</html>
